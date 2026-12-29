@@ -4,7 +4,7 @@ cask "mars" do
 
   url "https://github.com/krtvysinghhhh/Mars/releases/download/v#{version}/Mars-#{version}-arm64.zip"
   name "Mars"
-  desc "Native AI workspace with with local-first accounts"
+  desc "AI workspace with local-first accounts"
   homepage "https://github.com/krtvysinghhhh/Mars"
 
   livecheck do
