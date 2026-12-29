@@ -7,17 +7,15 @@ cask "mars" do
   desc "Native macOS AI workspace with local-first accounts"
   homepage "https://github.com/krtvysinghhhh/Mars"
 
-  depends_on macos: ">= :ventura"
-  depends_on arch: :arm64
-
-  app "Mars.app"
-
   livecheck do
     url :homepage
     regex(/Mars[._-]v?(\d+(?:\.\d+)+)[._-]arm64\.zip/i)
   end
 
-  zap trash: [
-    "~/Library/Preferences/dev.mars.workspace.plist",
-  ]
+  depends_on macos: ">= :ventura"
+  depends_on arch: :arm64
+
+  app "Mars.app"
+
+  zap trash: "~/Library/Preferences/dev.mars.workspace.plist"
 end
