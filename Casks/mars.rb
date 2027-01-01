@@ -1,6 +1,6 @@
 cask "mars" do
-  version "0.2.0"
-  sha256 "379837337c24677379db42ed4405b1eb07453f391e105c3a87dbd8c6c7f762d4"
+  version "0.3.0"
+  sha256 "02d0b07fba68bf95c09d3525a6c60fe05412a4f0f421ba311271cbe697320344"
 
   url "https://github.com/krtvysinghhhh/Mars/releases/download/v#{version}/Mars-#{version}-arm64.zip"
   name "Mars"
